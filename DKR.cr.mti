@@ -1,0 +1,41 @@
+C:/altera/91/labs/DKR/my_sum.v {1 {vlog -work work -nocovercells C:/altera/91/labs/DKR/my_sum.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module my_sum
+-- Compiling module bitsum
+
+Top level modules:
+	my_sum
+
+} {} {}} C:/altera/91/labs/DKR/ALB.v {1 {vlog -work work -nocovercells C:/altera/91/labs/DKR/ALB.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALB
+
+Top level modules:
+	ALB
+
+} {} {}} C:/altera/91/labs/DKR/my_sub.v {1 {vlog -work work -nocovercells C:/altera/91/labs/DKR/my_sub.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module my_sub
+-- Compiling module bitsum
+
+Top level modules:
+	my_sub
+
+} {} {}} C:/altera/91/labs/DKR/tb_ALB.v {2 {vlog -work work -nocovercells C:/altera/91/labs/DKR/tb_ALB.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module tb_ALB
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(19): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(23): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(27): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(31): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(36): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(41): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(46): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(50): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(54): Unterminated string literal continues onto next line.
+** Warning: C:/altera/91/labs/DKR/tb_ALB.v(58): Unterminated string literal continues onto next line.
+
+Top level modules:
+	tb_ALB
+
+} {} {}}

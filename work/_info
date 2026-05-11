@@ -1,0 +1,87 @@
+m255
+K3
+13
+cModel Technology
+dC:\altera\91\labs\IO42_Kuznietsova_lab6
+vALB
+IkoPcTKSBUU?NDeM25n04m3
+V?[IX`a`]^iLBC8_XK0R8V2
+Z0 dC:\altera\91\labs\DKR
+w1777812728
+8C:/altera/91/labs/DKR/ALB.v
+FC:/altera/91/labs/DKR/ALB.v
+L0 1
+Z1 OV;L;6.5b;42
+r1
+31
+Z2 !s102 -nocovercells
+Z3 o-work work -nocovercells -O0
+n@a@l@b
+!s100 T]?LMRR3WYNG`7zi4ik7J2
+!s85 0
+!s101 -O0
+vbitsum
+!s100 BLD4ao@6fBX?jgOPKQaAA2
+IdPFlnXnO9kY5eh1X`E1Bl3
+Vi9NGmz9LhHK1Bn8hXVK7o2
+Z4 dC:\altera\91\labs\DKR
+Z5 w1777812514
+Z6 8C:/altera/91/labs/DKR/my_sub.v
+Z7 FC:/altera/91/labs/DKR/my_sub.v
+L0 27
+R1
+r1
+!s85 0
+31
+!s101 -O0
+R2
+R3
+vmy_sub
+!s100 TVT<gLY=KTF<B7OAFiJhU0
+IljRDi^B0`3ZddMj@a4f<22
+V_@WgHSVJXCRCBIJ2>kjnS1
+R4
+R5
+R6
+R7
+L0 1
+R1
+r1
+!s85 0
+31
+!s101 -O0
+R2
+R3
+vmy_sum
+IbYI7MU5]i1:Sn51`7Q94W3
+V0ighHd^UeSL<C;5K9kdmT3
+R4
+w1777812498
+8C:/altera/91/labs/DKR/my_sum.v
+FC:/altera/91/labs/DKR/my_sum.v
+L0 1
+R1
+r1
+31
+R2
+R3
+!s100 1MHaNT73nMi8g^LzDcZNE0
+!s85 0
+!s101 -O0
+vtb_ALB
+I[6b1Kg8FfccAHeG<41B5o2
+VLEL3]XAT=Ek78LPT:S:;N0
+R4
+w1778060970
+8C:/altera/91/labs/DKR/tb_ALB.v
+FC:/altera/91/labs/DKR/tb_ALB.v
+L0 2
+R1
+r1
+31
+R2
+R3
+ntb_@a@l@b
+!s100 6zFYjLJ>lE[V:YGl5`7dP3
+!s85 0
+!s101 -O0
